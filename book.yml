@@ -1,0 +1,20 @@
+slug: sharh-khutbat-al-tawhid
+source_id: 6124
+source_key: "6124-fa-sharhe-khotbeye-tohidye"
+title:
+  original: "شرح خطبه توحيديه"
+  en: "Sharh Khutbat al-Tawhid"
+author:
+  original: "محمدباقربن محمدتقي مجلسي"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
