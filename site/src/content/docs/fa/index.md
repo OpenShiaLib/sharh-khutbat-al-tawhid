@@ -5,7 +5,13 @@ template: splash
 hero:
   title: "شرح خطبه‌ي توحيديه"
   tagline: "47 فصل · 0 صفحهٔ چاپی · 0 پاورقی"
-
+  actions:
+    - text: دانلود EPUB
+      link: https://github.com/OpenShiaLib/sharh-khutbat-al-tawhid/releases/latest/download/sharh-khutbat-al-tawhid-fa.epub
+      icon: download
+    - text: دانلود PDF
+      link: https://github.com/OpenShiaLib/sharh-khutbat-al-tawhid/releases/latest/download/sharh-khutbat-al-tawhid-fa.pdf
+      icon: download
 ---
 
 این متن صرفاً به‌عنوان مرجعِ پژوهشی و بدون داوری دربارهٔ محتوای آن منتشر شده است. انتشار آن به معنای تأیید، توصیه یا دعوت به باور یا عمل نیست.
