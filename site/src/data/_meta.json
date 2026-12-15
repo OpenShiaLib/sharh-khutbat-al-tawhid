@@ -7,5 +7,6 @@
   ],
   "source_language": "fa",
   "author": "محمدباقربن محمدتقي مجلسي",
-  "volumes": 1
+  "volumes": 1,
+  "exports": "single"
 }
